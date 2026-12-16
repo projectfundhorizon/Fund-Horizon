@@ -444,6 +444,11 @@
  ],
  "nippon": [
   {
+   "period": "2026-12",
+   "title": "Nippon India Mutual Fund factsheet 2026-12",
+   "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-December-2026.pdf"
+  },
+  {
    "period": "2026-11",
    "title": "Nippon India Mutual Fund factsheet 2026-11",
    "url": "https://mf.nipponindiaim.com/InvestorServices/FactSheetsDocuments/Nippon-FS-November-2026.pdf"
@@ -2531,6 +2536,11 @@
  ],
  "nj": [
   {
+   "period": "2026-11",
+   "title": "NJ Mutual Fund factsheet 2026-11",
+   "url": "https://downloads.njmutualfund.com/viewfile.php?file=NJ-Mutual-Fund-Factsheet---November-2026-20261216070459.pdf"
+  },
+  {
    "period": "2026-10",
    "title": "NJ Mutual Fund factsheet 2026-10",
    "url": "https://downloads.njmutualfund.com/viewfile.php?file=NJ-Mutual-Fund-Factsheet---October-2026-20261127062500.pdf"
@@ -3734,6 +3744,11 @@
  ],
  "invesco": [
   {
+   "period": "2026-11",
+   "title": "Invesco Mutual Fund factsheet 2026-11",
+   "url": "https://www.invescomutualfund.com/docs/default-source/factsheet/invesco-mf-factsheet-november-2026.pdf?sfvrsn=485613cd_1"
+  },
+  {
    "period": "2026-10",
    "title": "Invesco Mutual Fund factsheet 2026-10",
    "url": "https://www.invescomutualfund.com/docs/default-source/fact-sheet/invesco-factsheet-october-2026.pdf?sfvrsn=d76e13cd_1"
@@ -4480,7 +4495,7 @@
   {
    "period": "2026-11",
    "title": "Motilal Oswal Mutual Fund factsheet 2026-11",
-   "url": "https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/factsheet/2026/dec/Factsheet%20November%202026%20Active.pdf"
+   "url": "https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/factsheet/2026/dec/Factsheet%20November%202026%20Passive.pdf"
   },
   {
    "period": "2026-10",
