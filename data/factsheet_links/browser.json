@@ -407,6 +407,11 @@
  ],
  "mirae": [
   {
+   "period": "2026-12",
+   "title": "Mirae Asset Mutual Fund factsheet 2026-12",
+   "url": "https://www.miraeassetmf.co.in/docs/default-source/fachsheet/passive-factsheet---december-2026_new.pdf"
+  },
+  {
    "period": "2026-11",
    "title": "Mirae Asset Mutual Fund factsheet 2026-11",
    "url": "https://www.miraeassetmf.co.in/docs/default-source/fachsheet/active-factsheet---nov-2026.pdf"
@@ -5984,6 +5989,11 @@
  ],
  "angelone": [
   {
+   "period": "2026-11",
+   "title": "Angel One Mutual Fund factsheet 2026-11",
+   "url": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Nov-2026.pdf"
+  },
+  {
    "period": "2026-10",
    "title": "Angel One Mutual Fund factsheet 2026-10",
    "url": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/15/Factsheet-Angel-One-Mutual-Fund-Schemes-Oct-2026-1.pdf"
@@ -6147,6 +6157,11 @@
   }
  ],
  "quantum": [
+  {
+   "period": "2026-11",
+   "title": "Quantum Mutual Fund factsheet 2026-11",
+   "url": "https://www.quantumamc.com/FileCDN/FactSheet/370b3834-b02c-47ff-bd06-9641ed319ff4.pdf"
+  },
   {
    "period": "2026-10",
    "title": "Quantum Mutual Fund factsheet 2026-10",
