@@ -3627,12 +3627,12 @@
   {
    "period": "2026-11",
    "title": "LIC Mutual Fund factsheet 2026-11",
-   "url": "https://www.licmf.com/assets/downloads/monthly_fact_sheet/2026-2027/12/lic-mf-factsheet-30th-November-2026.pdf"
+   "url": "https://www.licmf.com/assets/downloads/monthly_fact_sheet/2026-2027/12/lic-mf-factsheet-30th-november-2026-111154910.pdf"
   },
   {
    "period": "2026-10",
    "title": "LIC Mutual Fund factsheet 2026-10",
-   "url": "https://www.licmf.com/assets/downloads/monthly_fact_sheet/2026-2027/11/lic-mf-factsheet-31st-october-2026-294800677.pdf"
+   "url": "https://www.licmf.com/assets/downloads/monthly_fact_sheet/2026-2027/11/lic-mf-factsheet-31st-october-2026.pdf"
   },
   {
    "period": "2026-09",
@@ -3751,7 +3751,7 @@
   {
    "period": "2026-11",
    "title": "Invesco Mutual Fund factsheet 2026-11",
-   "url": "https://www.invescomutualfund.com/docs/default-source/factsheet/invesco-mf-factsheet-november-2026.pdf?sfvrsn=485613cd_1"
+   "url": "https://www.invescomutualfund.com/docs/default-source/factsheet/invesco-mf-factsheet-november-20262c0542c8-69b1-4ed5-a8a4-b7ca6a816a47.pdf?sfvrsn=73c13cd_1"
   },
   {
    "period": "2026-10",
@@ -5174,6 +5174,11 @@
   }
  ],
  "choice": [
+  {
+   "period": "2026-11",
+   "title": "Choice Mutual Fund factsheet 2026-11",
+   "url": "https://choicemf.com/api/document/cszeLM15qe/Choice-Mutual-Fund-Factsheet-Full-Nov-2026.pdf"
+  },
   {
    "period": "2026-10",
    "title": "Choice Mutual Fund factsheet 2026-10",
