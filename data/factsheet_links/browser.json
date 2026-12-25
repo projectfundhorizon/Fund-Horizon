@@ -3756,7 +3756,7 @@
   {
    "period": "2026-10",
    "title": "Invesco Mutual Fund factsheet 2026-10",
-   "url": "https://www.invescomutualfund.com/docs/default-source/fact-sheet/invesco-factsheet-october-2026.pdf?sfvrsn=d76e13cd_1"
+   "url": "https://www.invescomutualfund.com/docs/default-source/factsheet/invesco-mf-factsheet-october-202666b4c5ef-03ff-46f8-b403-da861fe341f0.pdf?sfvrsn=dc0b13cd_1"
   },
   {
    "period": "2026-09",
@@ -8199,6 +8199,11 @@
  "iti": [],
  "jioblackrock": [
   {
+   "period": "2026-11",
+   "title": "Jio BlackRock Mutual Fund factsheet 2026-11",
+   "url": "https://cdnstorage-ddh3hqhvg3gyedd9.a02.azurefd.net/brcms/jioblackro-my2o6zf5-d08742.pdf"
+  },
+  {
    "period": "2026-10",
    "title": "Jio BlackRock Mutual Fund factsheet 2026-10",
    "url": "https://cdnstorage-ddh3hqhvg3gyedd9.a02.azurefd.net/brcms/jioblackro-mwsxmrd2-541a52.pdf"
@@ -8233,6 +8238,11 @@
  "navi": [],
  "sundaram": [],
  "tata": [
+  {
+   "period": "2026-11",
+   "title": "Tata Mutual Fund factsheet 2026-11",
+   "url": "https://betacms.tatamutualfund.com/system/files/2026-12/TataMF%20Factsheet-November2026.pdf"
+  },
   {
    "period": "2026-10",
    "title": "Tata Mutual Fund factsheet 2026-10",
